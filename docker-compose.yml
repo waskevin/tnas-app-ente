@@ -1,0 +1,6 @@
+services:
+  ente:
+    image: 11notes/ente:2026.03.23-nobody
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
